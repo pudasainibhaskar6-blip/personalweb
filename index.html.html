@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Private Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Password Screen -->
+<div id="passwordScreen">
+    <div class="password-container">
+        <h2>Enter Password</h2>
+        <input type="password" id="passwordInput" placeholder="Password">
+        <button onclick="checkPassword()">Enter</button>
+        <p id="errorMsg"></p>
+    </div>
+</div>
+
+<!-- Main Content -->
+<div id="mainContent" style="display:none;">
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#links">Links</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Welcome to My Private Website</h1>
+        <p>Your personal space online</p>
+    </header>
+
+    <section id="about" class="section fade-in">
+        <h2>About Me</h2>
+        <p>This is some personal text about me. You can add as many paragraphs as you like. Make it colorful, fun, or deep!</p>
+    </section>
+
+    <section id="gallery" class="section fade-in">
+        <h2>Gallery</h2>
+        <div class="media-grid">
+            <img src="image1.jpg" alt="Image 1">
+            <img src="image2.jpg" alt="Image 2">
+            <video controls>
+                <source src="video1.mp4" type="video/mp4">
+            </video>
+        </div>
+    </section>
+
+    <section id="links" class="section fade-in">
+        <h2>Useful Links</h2>
+        <ul>
+            <li><a href="https://www.example.com" target="_blank">Example</a></li>
+            <li><a href="https://www.youtube.com" target="_blank">YouTube</a></li>
+        </ul>
+    </section>
+
+    <section id="contact" class="section fade-in">
+        <h2>Contact Me</h2>
+        <form id="contactForm" onsubmit="submitForm(event)">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+        <p id="formMsg"></p>
+    </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

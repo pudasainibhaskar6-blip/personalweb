@@ -1,0 +1,169 @@
+/* General */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+    scroll-behavior: smooth;
+}
+
+/* Navigation */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.6);
+    z-index: 100;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 10px 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffdd59;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 150px 20px 50px;
+    color: white;
+    animation: fadeIn 2s;
+}
+
+/* Sections */
+.section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+    background: rgba(255,255,255,0.85);
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Media Grid */
+.media-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+img, video {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+img:hover, video:hover {
+    transform: scale(1.05);
+}
+
+/* Links */
+ul {
+    padding-left: 20px;
+}
+
+a {
+    color: #ff4e50;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #ff2e2e;
+}
+
+/* Forms */
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    transition: border 0.3s;
+}
+
+form input:focus, form textarea:focus {
+    border-color: #ff4e50;
+    outline: none;
+}
+
+form button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ff4e50;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+form button:hover {
+    background-color: #ff2e2e;
+    transform: scale(1.05);
+}
+
+/* Password Screen */
+#passwordScreen {
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:#000000cc;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.password-container {
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+}
+
+/* Animations */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1s ease-out;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes fadeIn {
+    from {opacity:0;}
+    to {opacity:1;}
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    header {
+        padding: 100px 20px 30px;
+    }
+    nav ul {
+        flex-direction: column;
+    }
+    nav ul li {
+        margin: 10px 0;
+    }
+}
